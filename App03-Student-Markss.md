@@ -1,6 +1,6 @@
 **Luke Lindsay, 22206266**
 
-#Description 
+# Description
 ***
 
 This app allows the user to input all the students data including their names and marks and will convert them into grades for the user to see. 
